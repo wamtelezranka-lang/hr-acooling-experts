@@ -1,0 +1,6 @@
+{
+  "name": "HR & A Cooling Experts Kenya",
+  "description": "Premier commercial and residential cooling, refrigeration, cold rooms, and post-harvest HVAC solutions with modern mobile-responsive navigation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
